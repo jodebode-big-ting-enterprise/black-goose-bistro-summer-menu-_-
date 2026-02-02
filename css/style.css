@@ -1,0 +1,33 @@
+html {
+    font-size: 100%;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+}
+
+h1 {
+    font: 400 2.5rem "Julius Sans One", Verdana, sans-serif;
+}
+
+h2 {
+    font-size: 1rem;
+}
+
+dt {
+    font-weight: bold;
+}
+
+strong {
+    font-style: italic;
+}
+
+#info{ font-family:monospace;color: rgb(58, 150, 161); }
+
+dt strong{color: red;}
+
+dd span {color: grey;}
+
+p.warning {color: red;} 
+
+sup{color: red;}
