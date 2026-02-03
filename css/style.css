@@ -3,15 +3,15 @@ html {
 }
 
 body {
-    font-family: Verdana, sans-serif;
+font-family: Georgia, serif; font-size: small; line-height: 1.75em;
 }
 
 h1 {
-    font: 400 2.5rem "Julius Sans One", Verdana, sans-serif;
-}
+font: bold 1.5em "Marko One", Georgia, serif;
+color: olive;text-shadow: .05em .05em .1em lightslategray;}
 
 h2 {
-    font-size: 1rem;
+    font-size: 1em; text-transform: uppercase; letter-spacing: .5em; color: olive;;
 }
 
 dt {
@@ -22,7 +22,13 @@ strong {
     font-style: italic;
 }
 
-#info{ font-family:monospace;color: rgb(58, 150, 161); }
+#info{font-style:italic ; color: grey }
+
+h1, h2, #info {text-align: center;}
+
+h2 + p{text-align: center; font-style: italic;}
+
+dt {font-weight: bold; color: sienna;}
 
 dt strong{color: red;}
 
@@ -31,3 +37,4 @@ dd span {color: grey;}
 p.warning {color: red;} 
 
 sup{color: red;}
+
